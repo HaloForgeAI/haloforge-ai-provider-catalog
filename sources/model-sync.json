@@ -564,6 +564,20 @@
           "maxTokens": 131072,
           "source": "minimax-models-docs",
           "status": "available"
+        },
+        {
+          "id": "MiniMax-M4",
+          "displayName": "MiniMax-M4",
+          "upstreamRefs": [
+            "models-dev-provider-catalog:minimax/MiniMax-M4",
+            "minimax-models-api:MiniMax-M4",
+            "vercel-ai-gateway-models:minimax/minimax-m4",
+            "openrouter-models:minimax/minimax-m4"
+          ],
+          "contextWindow": 1000000,
+          "maxTokens": 262144,
+          "status": "available",
+          "source": "models-dev-provider-catalog"
         }
       ],
       "agentGateways": []
@@ -1008,6 +1022,62 @@
           ],
           "contextWindow": 1000000,
           "maxTokens": 131072,
+          "status": "available",
+          "source": "models-dev-provider-catalog"
+        },
+        {
+          "id": "qwen4-35b-a3b",
+          "displayName": "Qwen4 35B-A3B",
+          "upstreamRefs": [
+            "models-dev-provider-catalog:alibaba/qwen4-35b-a3b",
+            "qwen-models-api:qwen4-35b-a3b",
+            "vercel-ai-gateway-models:alibaba/qwen4-35b-a3b",
+            "openrouter-models:qwen/qwen4-35b-a3b"
+          ],
+          "contextWindow": 1000000,
+          "maxTokens": 262144,
+          "status": "available",
+          "source": "models-dev-provider-catalog"
+        },
+        {
+          "id": "qwen4-max",
+          "displayName": "Qwen4 Max",
+          "upstreamRefs": [
+            "models-dev-provider-catalog:alibaba/qwen4-max",
+            "qwen-models-api:qwen4-max",
+            "vercel-ai-gateway-models:alibaba/qwen4-max",
+            "openrouter-models:qwen/qwen4-max"
+          ],
+          "contextWindow": 1000000,
+          "maxTokens": 262144,
+          "status": "available",
+          "source": "models-dev-provider-catalog"
+        },
+        {
+          "id": "qwen-plus-character",
+          "displayName": "Qwen Plus Character",
+          "upstreamRefs": [
+            "models-dev-provider-catalog:alibaba/qwen-plus-character",
+            "qwen-models-api:qwen-plus-character",
+            "vercel-ai-gateway-models:alibaba/qwen-plus-character",
+            "openrouter-models:qwen/qwen-plus-character"
+          ],
+          "contextWindow": 131072,
+          "maxTokens": 32768,
+          "status": "available",
+          "source": "models-dev-provider-catalog"
+        },
+        {
+          "id": "qwen-flash-character",
+          "displayName": "Qwen Flash Character",
+          "upstreamRefs": [
+            "models-dev-provider-catalog:alibaba/qwen-flash-character",
+            "qwen-models-api:qwen-flash-character",
+            "vercel-ai-gateway-models:alibaba/qwen-flash-character",
+            "openrouter-models:qwen/qwen-flash-character"
+          ],
+          "contextWindow": 32768,
+          "maxTokens": 32768,
           "status": "available",
           "source": "models-dev-provider-catalog"
         }
@@ -1554,6 +1624,34 @@
             "zai-models-api:glm-5.3-flashx",
             "vercel-ai-gateway-models:zai/glm-5.3-flashx",
             "openrouter-models:z-ai/glm-5.3-flashx"
+          ],
+          "contextWindow": 1000000,
+          "maxTokens": 131072,
+          "status": "available",
+          "source": "models-dev-provider-catalog"
+        },
+        {
+          "id": "glm-5.4",
+          "displayName": "GLM-5.4",
+          "upstreamRefs": [
+            "models-dev-provider-catalog:zai/glm-5.4",
+            "zai-models-api:glm-5.4",
+            "vercel-ai-gateway-models:zai/glm-5.4",
+            "openrouter-models:z-ai/glm-5.4"
+          ],
+          "contextWindow": 1000000,
+          "maxTokens": 131072,
+          "status": "available",
+          "source": "models-dev-provider-catalog"
+        },
+        {
+          "id": "glm-5.3-flashx-legal",
+          "displayName": "GLM-5.3-FlashX-Legal",
+          "upstreamRefs": [
+            "models-dev-provider-catalog:zai/glm-5.3-flashx-legal",
+            "zai-models-api:glm-5.3-flashx-legal",
+            "vercel-ai-gateway-models:zai/glm-5.3-flashx-legal",
+            "openrouter-models:z-ai/glm-5.3-flashx-legal"
           ],
           "contextWindow": 1000000,
           "maxTokens": 131072,
@@ -3671,6 +3769,66 @@
           ],
           "contextWindow": 1050000,
           "maxTokens": 128000,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "z-ai/glm-5.4",
+          "displayName": "GLM 5.4",
+          "upstreamRefs": [
+            "openrouter-models:z-ai/glm-5.4"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 943718,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "z-ai/glm-5.3-flash:tee",
+          "displayName": "GLM 5.3 Flash (TEE)",
+          "upstreamRefs": [
+            "openrouter-models:z-ai/glm-5.3-flash:tee"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 943718,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+          "displayName": "DeepSeek V4.1 Flash 1017 (TEE)",
+          "upstreamRefs": [
+            "openrouter-models:deepseek/deepseek-v4.1-flash-1017:tee"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 943718,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "minimax/minimax-m4",
+          "displayName": "MiniMax M4",
+          "upstreamRefs": [
+            "openrouter-models:minimax/minimax-m4"
+          ],
+          "contextWindow": 1000000,
+          "maxTokens": 524288,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "openai/gpt-5.6-cyber",
+          "displayName": "GPT-5.6 Cyber",
+          "upstreamRefs": [
+            "openrouter-models:openai/gpt-5.6-cyber"
+          ],
+          "contextWindow": 400000,
+          "maxTokens": 128000,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "qwen/qwen4-35b-a3b",
+          "displayName": "Qwen4 35B A3B",
+          "upstreamRefs": [
+            "openrouter-models:qwen/qwen4-35b-a3b"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 65536,
           "source": "openrouter-models"
         }
       ],

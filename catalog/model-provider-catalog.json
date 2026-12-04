@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-24T09:59:02.086Z",
+  "updatedAt": "2026-12-04T20:55:38.396Z",
   "source": "haloforge-ai-provider-catalog",
   "repository": "https://github.com/HaloForgeAI/haloforge-ai-provider-catalog",
   "upstreamSources": [
@@ -1399,6 +1399,38 @@
           "contextWindow": 1000000,
           "status": "available",
           "source": "qwen-models-docs"
+        },
+        {
+          "id": "qwen4-35b-a3b",
+          "displayName": "Qwen4 35B-A3B",
+          "contextWindow": 1000000,
+          "maxTokens": 262144,
+          "status": "available",
+          "source": "models-dev-provider-catalog"
+        },
+        {
+          "id": "qwen4-max",
+          "displayName": "Qwen4 Max",
+          "contextWindow": 1000000,
+          "maxTokens": 262144,
+          "status": "available",
+          "source": "models-dev-provider-catalog"
+        },
+        {
+          "id": "qwen-plus-character",
+          "displayName": "Qwen Plus Character",
+          "contextWindow": 131072,
+          "maxTokens": 32768,
+          "status": "available",
+          "source": "models-dev-provider-catalog"
+        },
+        {
+          "id": "qwen-flash-character",
+          "displayName": "Qwen Flash Character",
+          "contextWindow": 32768,
+          "maxTokens": 32768,
+          "status": "available",
+          "source": "models-dev-provider-catalog"
         }
       ],
       "agentGateways": [
@@ -1687,6 +1719,22 @@
           "maxTokens": 128000,
           "status": "available",
           "source": "litellm-model-catalog"
+        },
+        {
+          "id": "glm-5.4",
+          "displayName": "GLM-5.4",
+          "contextWindow": 1000000,
+          "maxTokens": 131072,
+          "status": "available",
+          "source": "models-dev-provider-catalog"
+        },
+        {
+          "id": "glm-5.3-flashx-legal",
+          "displayName": "GLM-5.3-FlashX-Legal",
+          "contextWindow": 1000000,
+          "maxTokens": 131072,
+          "status": "available",
+          "source": "models-dev-provider-catalog"
         }
       ],
       "agentGateways": [
@@ -1873,6 +1921,14 @@
           "status": "available",
           "source": "minimax-models-docs",
           "maxTokens": 131072
+        },
+        {
+          "id": "MiniMax-M4",
+          "displayName": "MiniMax-M4",
+          "contextWindow": 1000000,
+          "maxTokens": 262144,
+          "status": "available",
+          "source": "models-dev-provider-catalog"
         }
       ],
       "agentGateways": [
@@ -2534,7 +2590,7 @@
         {
           "id": "z-ai/glm-4.7",
           "displayName": "GLM 4.7",
-          "contextWindow": 204800,
+          "contextWindow": 202752,
           "maxTokens": 131072,
           "status": "deprecated",
           "source": "openrouter-models",
@@ -2634,8 +2690,8 @@
         {
           "id": "deepseek/deepseek-r1-0528",
           "displayName": "R1 0528",
-          "contextWindow": 128000,
-          "maxTokens": 32000,
+          "contextWindow": 163840,
+          "maxTokens": 32768,
           "status": "available",
           "source": "openrouter-models"
         },
@@ -2684,8 +2740,8 @@
         {
           "id": "minimax/minimax-m2.5",
           "displayName": "MiniMax M2.5",
-          "contextWindow": 198000,
-          "maxTokens": 32768,
+          "contextWindow": 65536,
+          "maxTokens": 58982,
           "status": "available",
           "source": "openrouter-models"
         },
@@ -3011,7 +3067,7 @@
           "id": "qwen/qwen3.6-35b-a3b",
           "displayName": "Qwen3.6 35B A3B",
           "contextWindow": 262144,
-          "maxTokens": 235929,
+          "maxTokens": 65536,
           "status": "available",
           "source": "openrouter-models"
         },
@@ -3029,7 +3085,7 @@
           "id": "qwen/qwen3.6-27b",
           "displayName": "Qwen3.6 27B",
           "contextWindow": 262144,
-          "maxTokens": 81920,
+          "maxTokens": 65536,
           "status": "available",
           "source": "openrouter-models"
         },
@@ -3045,7 +3101,7 @@
           "id": "qwen/qwen3.5-9b",
           "displayName": "Qwen3.5-9B",
           "contextWindow": 262144,
-          "maxTokens": 235929,
+          "maxTokens": 40960,
           "status": "deprecated",
           "source": "openrouter-models",
           "shutdownDate": "2026-10-21",
@@ -3097,7 +3153,7 @@
           "contextWindow": 262144,
           "status": "available",
           "source": "openrouter-models",
-          "maxTokens": 81920
+          "maxTokens": 235929
         },
         {
           "id": "qwen/qwen3-coder-next",
@@ -3313,7 +3369,7 @@
           "id": "openai/gpt-oss-20b",
           "displayName": "gpt-oss-20b",
           "contextWindow": 131072,
-          "maxTokens": 117964,
+          "maxTokens": 65536,
           "status": "available",
           "source": "openrouter-models"
         },
@@ -3770,21 +3826,21 @@
           "id": "deepseek/deepseek-v4-pro-0813",
           "displayName": "DeepSeek V4 Pro 0813",
           "contextWindow": 1048576,
-          "maxTokens": 943718,
+          "maxTokens": 393216,
           "source": "openrouter-models"
         },
         {
           "id": "qwen/qwen3.8-2.4t-a95b",
           "displayName": "Qwen3.8 2.4T A95B",
-          "contextWindow": 262144,
-          "maxTokens": 65536,
+          "contextWindow": 1000000,
+          "maxTokens": 900000,
           "source": "openrouter-models"
         },
         {
           "id": "qwen/qwen3.8-27b",
           "displayName": "Qwen3.8 27B",
           "contextWindow": 262144,
-          "maxTokens": 131072,
+          "maxTokens": 235929,
           "source": "openrouter-models"
         },
         {
@@ -3862,7 +3918,7 @@
           "id": "deepseek/deepseek-v4.1-flash",
           "displayName": "DeepSeek V4.1 Flash",
           "contextWindow": 1048576,
-          "maxTokens": 393216,
+          "maxTokens": 943718,
           "source": "openrouter-models"
         },
         {
@@ -3946,7 +4002,7 @@
           "id": "deepseek/deepseek-v4.1-flash-1017",
           "displayName": "DeepSeek V4.1 Flash 1017",
           "contextWindow": 1048576,
-          "maxTokens": 393216,
+          "maxTokens": 384000,
           "source": "openrouter-models"
         },
         {
@@ -4068,6 +4124,48 @@
           "displayName": "Qwen3 Max Thinking via OpenRouter",
           "contextWindow": 262144,
           "status": "available",
+          "source": "openrouter-models"
+        },
+        {
+          "id": "z-ai/glm-5.4",
+          "displayName": "GLM 5.4",
+          "contextWindow": 1048576,
+          "maxTokens": 943718,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "z-ai/glm-5.3-flash:tee",
+          "displayName": "GLM 5.3 Flash (TEE)",
+          "contextWindow": 1048576,
+          "maxTokens": 943718,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+          "displayName": "DeepSeek V4.1 Flash 1017 (TEE)",
+          "contextWindow": 1048576,
+          "maxTokens": 943718,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "minimax/minimax-m4",
+          "displayName": "MiniMax M4",
+          "contextWindow": 1000000,
+          "maxTokens": 524288,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "openai/gpt-5.6-cyber",
+          "displayName": "GPT-5.6 Cyber",
+          "contextWindow": 400000,
+          "maxTokens": 128000,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "qwen/qwen4-35b-a3b",
+          "displayName": "Qwen4 35B A3B",
+          "contextWindow": 1048576,
+          "maxTokens": 65536,
           "source": "openrouter-models"
         }
       ],
