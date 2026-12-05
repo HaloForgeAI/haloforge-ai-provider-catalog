@@ -142,6 +142,38 @@
       "source": "models-dev-provider-catalog"
     },
     {
+      "id": "qwen4-35b-a3b",
+      "displayName": "Qwen4 35B-A3B",
+      "contextWindow": 1000000,
+      "maxTokens": 262144,
+      "status": "available",
+      "source": "models-dev-provider-catalog"
+    },
+    {
+      "id": "qwen4-max",
+      "displayName": "Qwen4 Max",
+      "contextWindow": 1000000,
+      "maxTokens": 262144,
+      "status": "available",
+      "source": "models-dev-provider-catalog"
+    },
+    {
+      "id": "qwen-plus-character",
+      "displayName": "Qwen Plus Character",
+      "contextWindow": 131072,
+      "maxTokens": 32768,
+      "status": "available",
+      "source": "models-dev-provider-catalog"
+    },
+    {
+      "id": "qwen-flash-character",
+      "displayName": "Qwen Flash Character",
+      "contextWindow": 32768,
+      "maxTokens": 32768,
+      "status": "available",
+      "source": "models-dev-provider-catalog"
+    },
+    {
       "id": "qwen3-max",
       "displayName": "Qwen3 Max",
       "contextWindow": 262144,
@@ -187,38 +219,6 @@
       "contextWindow": 1000000,
       "status": "available",
       "source": "qwen-models-docs"
-    },
-    {
-      "id": "qwen4-35b-a3b",
-      "displayName": "Qwen4 35B-A3B",
-      "contextWindow": 1000000,
-      "maxTokens": 262144,
-      "status": "available",
-      "source": "models-dev-provider-catalog"
-    },
-    {
-      "id": "qwen4-max",
-      "displayName": "Qwen4 Max",
-      "contextWindow": 1000000,
-      "maxTokens": 262144,
-      "status": "available",
-      "source": "models-dev-provider-catalog"
-    },
-    {
-      "id": "qwen-plus-character",
-      "displayName": "Qwen Plus Character",
-      "contextWindow": 131072,
-      "maxTokens": 32768,
-      "status": "available",
-      "source": "models-dev-provider-catalog"
-    },
-    {
-      "id": "qwen-flash-character",
-      "displayName": "Qwen Flash Character",
-      "contextWindow": 32768,
-      "maxTokens": 32768,
-      "status": "available",
-      "source": "models-dev-provider-catalog"
     }
   ],
   "agentGateways": [
