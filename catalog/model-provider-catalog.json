@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T07:55:13.781Z",
+  "updatedAt": "2026-12-05T20:35:21.148Z",
   "source": "haloforge-ai-provider-catalog",
   "repository": "https://github.com/HaloForgeAI/haloforge-ai-provider-catalog",
   "upstreamSources": [
@@ -2652,8 +2652,8 @@
         {
           "id": "deepseek/deepseek-v3.2",
           "displayName": "DeepSeek V3.2",
-          "contextWindow": 163840,
-          "maxTokens": 147456,
+          "contextWindow": 131072,
+          "maxTokens": 65536,
           "status": "deprecated",
           "source": "openrouter-models",
           "shutdownDate": "2026-09-28",
@@ -3369,7 +3369,7 @@
           "id": "openai/gpt-oss-20b",
           "displayName": "gpt-oss-20b",
           "contextWindow": 131072,
-          "maxTokens": 65536,
+          "maxTokens": 117964,
           "status": "available",
           "source": "openrouter-models"
         },
