@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T07:41:19.839Z",
+  "updatedAt": "2026-12-06T20:36:54.611Z",
   "source": "haloforge-ai-provider-catalog",
   "repository": "https://github.com/HaloForgeAI/haloforge-ai-provider-catalog",
   "upstreamSources": [
@@ -2724,8 +2724,8 @@
         {
           "id": "deepseek/deepseek-chat",
           "displayName": "DeepSeek V3",
-          "contextWindow": 163840,
-          "maxTokens": 16384,
+          "contextWindow": 128000,
+          "maxTokens": 16000,
           "status": "available",
           "source": "openrouter-models"
         },
@@ -3883,7 +3883,7 @@
           "id": "z-ai/glm-5.3-flash",
           "displayName": "GLM 5.3 Flash",
           "contextWindow": 1048576,
-          "maxTokens": 943718,
+          "maxTokens": 131072,
           "source": "openrouter-models"
         },
         {
