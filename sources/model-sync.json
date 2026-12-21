@@ -1206,6 +1206,34 @@
           "maxTokens": 262144,
           "status": "available",
           "source": "models-dev-provider-catalog"
+        },
+        {
+          "id": "mistral-5-nano",
+          "displayName": "Mistral 5 Nano",
+          "upstreamRefs": [
+            "models-dev-provider-catalog:mistral/mistral-5-nano",
+            "mistral-models-api:mistral-5-nano",
+            "vercel-ai-gateway-models:mistral/mistral-5-nano",
+            "openrouter-models:mistralai/mistral-5-nano"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 256000,
+          "status": "available",
+          "source": "models-dev-provider-catalog"
+        },
+        {
+          "id": "mistral-5-flash",
+          "displayName": "Mistral 5 Flash",
+          "upstreamRefs": [
+            "models-dev-provider-catalog:mistral/mistral-5-flash",
+            "mistral-models-api:mistral-5-flash",
+            "vercel-ai-gateway-models:mistral/mistral-5-flash",
+            "openrouter-models:mistralai/mistral-5-flash"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 256000,
+          "status": "available",
+          "source": "models-dev-provider-catalog"
         }
       ],
       "agentGateways": []
@@ -3829,6 +3857,106 @@
           ],
           "contextWindow": 1048576,
           "maxTokens": 65536,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "z-ai/glm-5.3:free",
+          "displayName": "GLM 5.3 (free)",
+          "upstreamRefs": [
+            "openrouter-models:z-ai/glm-5.3:free"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 943718,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "z-ai/glm-5.1:tee",
+          "displayName": "GLM 5.1 (TEE)",
+          "upstreamRefs": [
+            "openrouter-models:z-ai/glm-5.1:tee"
+          ],
+          "contextWindow": 202752,
+          "maxTokens": 65535,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+          "displayName": "DeepSeek V4.1 Flash 1214 (TEE)",
+          "upstreamRefs": [
+            "openrouter-models:deepseek/deepseek-v4.1-flash-1214:tee"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 393216,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "displayName": "DeepSeek V4.1 Flash 1214",
+          "upstreamRefs": [
+            "openrouter-models:deepseek/deepseek-v4.1-flash-1214"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 943718,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "moonshotai/kimi-k3:tee",
+          "displayName": "Kimi K3 (TEE)",
+          "upstreamRefs": [
+            "openrouter-models:moonshotai/kimi-k3:tee"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 65535,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "openai/gpt-6.3-astra",
+          "displayName": "GPT-6.3 Astra",
+          "upstreamRefs": [
+            "openrouter-models:openai/gpt-6.3-astra"
+          ],
+          "contextWindow": 1050000,
+          "maxTokens": 128000,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "qwen/qwen4-35b-a3b:tee",
+          "displayName": "Qwen4 35B A3B (TEE)",
+          "upstreamRefs": [
+            "openrouter-models:qwen/qwen4-35b-a3b:tee"
+          ],
+          "contextWindow": 262144,
+          "maxTokens": 235929,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "qwen/qwen3.8-27b:tee",
+          "displayName": "Qwen3.8 27B (TEE)",
+          "upstreamRefs": [
+            "openrouter-models:qwen/qwen3.8-27b:tee"
+          ],
+          "contextWindow": 262144,
+          "maxTokens": 65536,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "qwen/qwen3.6-27b:tee",
+          "displayName": "Qwen3.6 27B (TEE)",
+          "upstreamRefs": [
+            "openrouter-models:qwen/qwen3.6-27b:tee"
+          ],
+          "contextWindow": 262144,
+          "maxTokens": 65536,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "qwen/qwen3.5-27b:tee",
+          "displayName": "Qwen3.5-27B (TEE)",
+          "upstreamRefs": [
+            "openrouter-models:qwen/qwen3.5-27b:tee"
+          ],
+          "contextWindow": 262144,
+          "maxTokens": 235929,
           "source": "openrouter-models"
         }
       ],
