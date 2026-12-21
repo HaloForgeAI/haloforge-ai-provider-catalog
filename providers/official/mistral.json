@@ -76,6 +76,22 @@
       "status": "available",
       "source": "litellm-model-catalog",
       "maxTokens": 4096
+    },
+    {
+      "id": "mistral-5-nano",
+      "displayName": "Mistral 5 Nano",
+      "contextWindow": 1048576,
+      "maxTokens": 256000,
+      "status": "available",
+      "source": "models-dev-provider-catalog"
+    },
+    {
+      "id": "mistral-5-flash",
+      "displayName": "Mistral 5 Flash",
+      "contextWindow": 1048576,
+      "maxTokens": 256000,
+      "status": "available",
+      "source": "models-dev-provider-catalog"
     }
   ],
   "agentGateways": [
