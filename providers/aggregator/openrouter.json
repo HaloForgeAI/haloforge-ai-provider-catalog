@@ -593,7 +593,7 @@
       "id": "qwen/qwen3.5-35b-a3b",
       "displayName": "Qwen3.5-35B-A3B",
       "contextWindow": 262144,
-      "maxTokens": 131072,
+      "maxTokens": 81920,
       "status": "available",
       "source": "openrouter-models"
     },
@@ -635,7 +635,7 @@
       "contextWindow": 262144,
       "status": "available",
       "source": "openrouter-models",
-      "maxTokens": 81920
+      "maxTokens": 235929
     },
     {
       "id": "qwen/qwen3-coder-next",
@@ -971,7 +971,7 @@
       "id": "qwen/qwen3-next-80b-a3b-instruct",
       "displayName": "Qwen3 Next 80B A3B Instruct",
       "contextWindow": 262144,
-      "maxTokens": 235929,
+      "maxTokens": 16384,
       "status": "available",
       "source": "openrouter-models"
     },
@@ -1290,7 +1290,7 @@
       "id": "qwen/qwen3.7-flash",
       "displayName": "Qwen3.7 Flash",
       "contextWindow": 1000000,
-      "maxTokens": 65536,
+      "maxTokens": 131072,
       "status": "available",
       "source": "openrouter-models"
     },
@@ -1320,7 +1320,10 @@
       "displayName": "Qwen3.8 2.4T A95B",
       "contextWindow": 1000000,
       "maxTokens": 900000,
-      "source": "openrouter-models"
+      "source": "openrouter-models",
+      "status": "deprecated",
+      "shutdownDate": "2027-01-19",
+      "disabledByDefault": true
     },
     {
       "id": "qwen/qwen3.8-27b",
@@ -1488,7 +1491,7 @@
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "displayName": "DeepSeek V4.1 Flash 1017",
       "contextWindow": 1048576,
-      "maxTokens": 393216,
+      "maxTokens": 943718,
       "source": "openrouter-models"
     },
     {
@@ -1515,8 +1518,8 @@
     {
       "id": "moonshotai/kimi-k3.1-pro",
       "displayName": "Kimi K3.1 Pro",
-      "contextWindow": 770000,
-      "maxTokens": 693000,
+      "contextWindow": 1048576,
+      "maxTokens": 943718,
       "source": "openrouter-models"
     },
     {
@@ -1586,7 +1589,7 @@
       "id": "deepseek/deepseek-v4.1-flash-1017:tee",
       "displayName": "DeepSeek V4.1 Flash 1017 (TEE)",
       "contextWindow": 1048576,
-      "maxTokens": 943718,
+      "maxTokens": 65536,
       "source": "openrouter-models"
     },
     {
@@ -1608,6 +1611,76 @@
       "displayName": "Qwen4 35B A3B",
       "contextWindow": 500000,
       "maxTokens": 65536,
+      "source": "openrouter-models"
+    },
+    {
+      "id": "z-ai/glm-5.3:free",
+      "displayName": "GLM 5.3 (free)",
+      "contextWindow": 1048576,
+      "maxTokens": 943718,
+      "source": "openrouter-models"
+    },
+    {
+      "id": "z-ai/glm-5.1:tee",
+      "displayName": "GLM 5.1 (TEE)",
+      "contextWindow": 202752,
+      "maxTokens": 65535,
+      "source": "openrouter-models"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+      "displayName": "DeepSeek V4.1 Flash 1214 (TEE)",
+      "contextWindow": 1048576,
+      "maxTokens": 65536,
+      "source": "openrouter-models"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "displayName": "DeepSeek V4.1 Flash 1214",
+      "contextWindow": 1048576,
+      "maxTokens": 943718,
+      "source": "openrouter-models"
+    },
+    {
+      "id": "moonshotai/kimi-k3:tee",
+      "displayName": "Kimi K3 (TEE)",
+      "contextWindow": 1048576,
+      "maxTokens": 65535,
+      "source": "openrouter-models"
+    },
+    {
+      "id": "openai/gpt-6.3-astra",
+      "displayName": "GPT-6.3 Astra",
+      "contextWindow": 1050000,
+      "maxTokens": 128000,
+      "source": "openrouter-models"
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b:tee",
+      "displayName": "Qwen4 35B A3B (TEE)",
+      "contextWindow": 262144,
+      "maxTokens": 235929,
+      "source": "openrouter-models"
+    },
+    {
+      "id": "qwen/qwen3.8-27b:tee",
+      "displayName": "Qwen3.8 27B (TEE)",
+      "contextWindow": 262144,
+      "maxTokens": 235929,
+      "source": "openrouter-models"
+    },
+    {
+      "id": "qwen/qwen3.6-27b:tee",
+      "displayName": "Qwen3.6 27B (TEE)",
+      "contextWindow": 262144,
+      "maxTokens": 65536,
+      "source": "openrouter-models"
+    },
+    {
+      "id": "qwen/qwen3.5-27b:tee",
+      "displayName": "Qwen3.5-27B (TEE)",
+      "contextWindow": 262144,
+      "maxTokens": 235929,
       "source": "openrouter-models"
     },
     {
@@ -1655,73 +1728,31 @@
       "source": "openrouter-models"
     },
     {
-      "id": "z-ai/glm-5.3:free",
-      "displayName": "GLM 5.3 (free)",
+      "id": "z-ai/glm-5.3:tee",
+      "displayName": "GLM 5.3 (TEE)",
       "contextWindow": 1048576,
       "maxTokens": 943718,
       "source": "openrouter-models"
     },
     {
-      "id": "z-ai/glm-5.1:tee",
-      "displayName": "GLM 5.1 (TEE)",
-      "contextWindow": 202752,
-      "maxTokens": 65535,
-      "source": "openrouter-models"
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214:tee",
-      "displayName": "DeepSeek V4.1 Flash 1214 (TEE)",
-      "contextWindow": 1048576,
-      "maxTokens": 393216,
-      "source": "openrouter-models"
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214",
-      "displayName": "DeepSeek V4.1 Flash 1214",
+      "id": "moonshotai/kimi-k3.2-flash",
+      "displayName": "Kimi K3.2 Flash",
       "contextWindow": 1048576,
       "maxTokens": 943718,
       "source": "openrouter-models"
     },
     {
-      "id": "moonshotai/kimi-k3:tee",
-      "displayName": "Kimi K3 (TEE)",
+      "id": "moonshotai/kimi-k3.1-pro:tee",
+      "displayName": "Kimi K3.1 Pro (TEE)",
       "contextWindow": 1048576,
-      "maxTokens": 65535,
+      "maxTokens": 943718,
       "source": "openrouter-models"
     },
     {
-      "id": "openai/gpt-6.3-astra",
-      "displayName": "GPT-6.3 Astra",
+      "id": "openai/gpt-6.2-cyber",
+      "displayName": "GPT-6.2 Cyber",
       "contextWindow": 1050000,
       "maxTokens": 128000,
-      "source": "openrouter-models"
-    },
-    {
-      "id": "qwen/qwen4-35b-a3b:tee",
-      "displayName": "Qwen4 35B A3B (TEE)",
-      "contextWindow": 262144,
-      "maxTokens": 235929,
-      "source": "openrouter-models"
-    },
-    {
-      "id": "qwen/qwen3.8-27b:tee",
-      "displayName": "Qwen3.8 27B (TEE)",
-      "contextWindow": 262144,
-      "maxTokens": 65536,
-      "source": "openrouter-models"
-    },
-    {
-      "id": "qwen/qwen3.6-27b:tee",
-      "displayName": "Qwen3.6 27B (TEE)",
-      "contextWindow": 262144,
-      "maxTokens": 65536,
-      "source": "openrouter-models"
-    },
-    {
-      "id": "qwen/qwen3.5-27b:tee",
-      "displayName": "Qwen3.5-27B (TEE)",
-      "contextWindow": 262144,
-      "maxTokens": 235929,
       "source": "openrouter-models"
     }
   ],
