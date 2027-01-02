@@ -79,6 +79,14 @@
       "fallbackModelId": "kimi-k2.5",
       "disabledByDefault": true,
       "source": "litellm-model-catalog"
+    },
+    {
+      "id": "kimi-k3.2-flash",
+      "displayName": "Kimi K3.2 Flash",
+      "contextWindow": 1048576,
+      "maxTokens": 1048576,
+      "status": "available",
+      "source": "models-dev-provider-catalog"
     }
   ],
   "agentGateways": [

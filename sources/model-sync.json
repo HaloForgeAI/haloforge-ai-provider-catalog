@@ -192,6 +192,26 @@
           "contextWindow": 1000000,
           "maxTokens": 128000,
           "source": "anthropic-models-api"
+        },
+        {
+          "id": "claude-sonnet-5-6",
+          "displayName": "Claude Sonnet 5.6",
+          "upstreamRefs": [
+            "anthropic-models-api:claude-sonnet-5-6"
+          ],
+          "contextWindow": 1000000,
+          "maxTokens": 128000,
+          "source": "anthropic-models-api"
+        },
+        {
+          "id": "claude-opus-5-6",
+          "displayName": "Claude Opus 5.6",
+          "upstreamRefs": [
+            "anthropic-models-api:claude-opus-5-6"
+          ],
+          "contextWindow": 1000000,
+          "maxTokens": 128000,
+          "source": "anthropic-models-api"
         }
       ],
       "agentGateways": []
@@ -684,6 +704,20 @@
             "moonshot-models-api:kimi-k3.1-pro",
             "vercel-ai-gateway-models:moonshotai/kimi-k3.1-pro",
             "openrouter-models:moonshotai/kimi-k3.1-pro"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 1048576,
+          "status": "available",
+          "source": "models-dev-provider-catalog"
+        },
+        {
+          "id": "kimi-k3.2-flash",
+          "displayName": "Kimi K3.2 Flash",
+          "upstreamRefs": [
+            "models-dev-provider-catalog:moonshotai/kimi-k3.2-flash",
+            "moonshot-models-api:kimi-k3.2-flash",
+            "vercel-ai-gateway-models:moonshotai/kimi-k3.2-flash",
+            "openrouter-models:moonshotai/kimi-k3.2-flash"
           ],
           "contextWindow": 1048576,
           "maxTokens": 1048576,
@@ -3957,6 +3991,106 @@
           ],
           "contextWindow": 262144,
           "maxTokens": 235929,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "z-ai/glm-5.4:tee",
+          "displayName": "GLM 5.4 (TEE)",
+          "upstreamRefs": [
+            "openrouter-models:z-ai/glm-5.4:tee"
+          ],
+          "contextWindow": 262144,
+          "maxTokens": 131072,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "z-ai/glm-5.3:tee",
+          "displayName": "GLM 5.3 (TEE)",
+          "upstreamRefs": [
+            "openrouter-models:z-ai/glm-5.3:tee"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 943718,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "deepseek/deepseek-v3.2:tee",
+          "displayName": "DeepSeek V3.2 (TEE)",
+          "upstreamRefs": [
+            "openrouter-models:deepseek/deepseek-v3.2:tee"
+          ],
+          "contextWindow": 163840,
+          "maxTokens": 65536,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "moonshotai/kimi-k3.2-flash",
+          "displayName": "Kimi K3.2 Flash",
+          "upstreamRefs": [
+            "openrouter-models:moonshotai/kimi-k3.2-flash"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 943718,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "moonshotai/kimi-k3.1-pro:tee",
+          "displayName": "Kimi K3.1 Pro (TEE)",
+          "upstreamRefs": [
+            "openrouter-models:moonshotai/kimi-k3.1-pro:tee"
+          ],
+          "contextWindow": 1048576,
+          "maxTokens": 65535,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "openai/gpt-oss-120b:tee",
+          "displayName": "gpt-oss-120b (TEE)",
+          "upstreamRefs": [
+            "openrouter-models:openai/gpt-oss-120b:tee"
+          ],
+          "contextWindow": 131072,
+          "maxTokens": 65536,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "openai/gpt-6.2-cyber",
+          "displayName": "GPT-6.2 Cyber",
+          "upstreamRefs": [
+            "openrouter-models:openai/gpt-6.2-cyber"
+          ],
+          "contextWindow": 1050000,
+          "maxTokens": 128000,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+          "displayName": "Qwen3 VL 30B A3B Instruct (TEE)",
+          "upstreamRefs": [
+            "openrouter-models:qwen/qwen3-vl-30b-a3b-instruct:tee"
+          ],
+          "contextWindow": 262144,
+          "maxTokens": 16384,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "qwen/qwen3-coder-next:tee",
+          "displayName": "Qwen3 Coder Next (TEE)",
+          "upstreamRefs": [
+            "openrouter-models:qwen/qwen3-coder-next:tee"
+          ],
+          "contextWindow": 262144,
+          "maxTokens": 65536,
+          "source": "openrouter-models"
+        },
+        {
+          "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+          "displayName": "Qwen3 30B A3B Instruct 2507 (TEE)",
+          "upstreamRefs": [
+            "openrouter-models:qwen/qwen3-30b-a3b-instruct-2507:tee"
+          ],
+          "contextWindow": 262144,
+          "maxTokens": 65536,
           "source": "openrouter-models"
         }
       ],
